@@ -1,0 +1,25 @@
+So, I'm trying to work on a task that is very important, but I need you to understand that when we make changes, we are supposed to follow certain rules and principles that are important:
+
+1. **Don’t presume anything.**
+2. **Always audit first rather than working blindly**, because services might be interdependent, and understanding those dependencies is important.
+3. **Everything needs to be unit-tested and regression-tested.**
+4. **Always review `docs/memory/*` for previous old work** that has been carried forward for context, so that you don’t miss anything or accidentally break existing functionality same you need to review `plan/*` for present work which was carried.
+5. **Understand precisely what we are doing.** Never go for a one-shot solution. Always aim for the optimal approach and ensure the solution is production-grade.
+
+We are currently working on fixing or [investigating, analysis etc.]**“ Your comprehensive and vague statment ”**.
+
+One important point: we have already built part of many functionalities which is drafted already within `plans/*`, so you need to carefully understand what already exists before proposing anything new. We should avoid duplicating functionality or introducing inconsistencies.
+
+Here is the app repository:
+
+`C:\Users\_Directory_for_another_repo`
+
+**Be very careful: we are currently working in the backend repository.**
+
+Also, use the /improve deep skill.
+
+For now, this is **analysis only** -- **do not implement anything**. The goal at this stage is to thoroughly understand the existing architecture, previous work, dependencies, and requirements, and determine precisely what we need to do to implement this feature correctly.
+
+Do not jump to a solution. First audit and understand the existing system in detail, then define the optimal, production-grade approach we are required and mind since you have given documentation from `docs/memory/*` and `plan/*` this doesn't mean you will not audit the codebase cause the docs might be older and stale as well so you need to follow double confirmation rule aspect.
+
+

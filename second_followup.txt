@@ -1,0 +1,11 @@
+
+I want you to look over above issue, but before that, I want you to draft the next phase in `plan/*` only. Since you already have the proper context, understand what the phase should be and write out a plan for it, because we don’t have one yet.
+
+I want to work in phased plans rather than doing everything in one bulk plan maybe starting with roadmap then to phases. I also don’t want to work in a one-shot manner. I want the process to be as optimal and deliberate as possible, also keep intact we need to follow same design pattern and not to make similar logic which might be pre-existing within module file, also keep intact we need to follow modular and clean code principle, and also we don't need to cramp off everything.
+
+While you plan always make sure to use the /improve deep skill first, create the plan and the relevant files so I can review and understand the approach before I approve it.
+
+Go ahead now, and make sure you know your root instructions meticulously within this codebase.
+
+Also even if you make roadmap things please make sure to be as human as possible not too much of technicality is required for humans to understand so as junior who can understand problem easy and explain it somehow what is it exactly, also try including this in pattern Situation, Task, Action, Result, while also you be explaining how we are using existing PostgreSQL capability ranging from controller, repo, services, workers, or any brokers etc.
+
